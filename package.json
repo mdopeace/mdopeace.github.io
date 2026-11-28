@@ -20,7 +20,7 @@
     "test:release": "node --test tests/ui-release.test.mjs"
   },
   "dependencies": {
-    "@mdopeace/ui": "0.1.0",
+    "@mdopeace/ui": "0.2.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
